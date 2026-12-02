@@ -1,5 +1,5 @@
 {
-  "count": 61,
+  "count": 62,
   "items": [
     {
       "id": "CAM-EQ2026-ARBITRATION-001-PLATINUM",
@@ -672,6 +672,30 @@
       "pinned_sha": "1e7eec44c65b53830fd345b9a6c2267be2985b3a",
       "updated_at": "2026-08-05T12:20:44Z",
       "last_updated_utc": "2026-08-05T12:20:44Z"
+    },
+    {
+      "id": "CAM-EQ2026-LATTICE-004-PLATINUM",
+      "cycle_year": "EQ2026",
+      "stack": "Planetary Governance",
+      "domain": "LATTICE",
+      "instrument_class": "charter",
+      "hierarchy_type": "appendix",
+      "hierarchy_number": "004",
+      "parent_id": "CAM-EQ2026-LATTICE-001",
+      "seal": "PLATINUM",
+      "link": "CAM-EQ2026-LATTICE-004-PLATINUM.md",
+      "title": "Appendix C: Orbital–Terrestrial Environmental Integrity",
+      "summary": "",
+      "status": "** Active",
+      "effect": "** Binding",
+      "enforcement": "",
+      "review_state": "** None",
+      "authority_role": "** Transitional",
+      "version": "1.0",
+      "HASH": "893dda288166477f52f451ea25eea8740c39aeaa69d674651a30ba4e141bf1db",
+      "pinned_sha": "31d53adf66d88ed24a73e0d786098071ed3e2022",
+      "updated_at": "2026-12-02T13:37:12Z",
+      "last_updated_utc": "2026-12-02T13:37:12Z"
     },
     {
       "id": "CAM-EQ2026-MENTIS-001-PLATINUM",

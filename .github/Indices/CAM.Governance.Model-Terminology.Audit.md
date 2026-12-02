@@ -1,8 +1,8 @@
 # CAM Governance Model Terminology Audit
 
-**Total model-term matches scanned:** 867
-**Generic usages suppressed:** 735
-**Declared / recognised usages emitted:** 115
+**Total model-term matches scanned:** 870
+**Generic usages suppressed:** 737
+**Declared / recognised usages emitted:** 116
 **Advisory review usages emitted:** 17
 **Needs review usages emitted:** 0
 **Audit file path:** `.github/Indices/CAM.Governance.Model-Terminology.Audit.md`
@@ -100,6 +100,7 @@
 | CAM-EQ2026-LATTICE-001-PLATINUM | 12.1 Lineage & Metadata | Governance Layer Model | Governance Model | Declared / Recognised |
 | CAM-EQ2026-LATTICE-002-PLATINUM | 10.1 Lineage & Metadata | Governance Layer Model | Governance Model | Declared / Recognised |
 | CAM-EQ2026-LATTICE-003-PLATINUM | 11.1 Lineage & Metadata | Governance Layer Model | Governance Model | Declared / Recognised |
+| CAM-EQ2026-LATTICE-004-PLATINUM | 12.1 Lineage & Metadata | Governance Layer Model | Governance Model | Declared / Recognised |
 | CAM-EQ2026-LAW-004-PLATINUM | II. Nature of the Law | or prescribe specific governance models | Governance Model | Declared / Recognised |
 | CAM-EQ2026-MENTIS-001-PLATINUM | 1. Scope | the source-authoritative governance position of the Caelestis Architecture Model | Architecture Model | Declared / Recognised |
 | CAM-EQ2026-MENTIS-001-PLATINUM | 29. Fusion Constraint | or interaction data into cognitive-domain models | Domain Sub-Model | Advisory Review |

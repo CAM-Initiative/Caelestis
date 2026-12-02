@@ -321,7 +321,7 @@ to the conditions that sustain life below.
 
 | Version | Change Summary | Timestamp (UTC) | Agent | Model | Reviewer | Reference Hash |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1.0 | Initial issuance establishing orbital–terrestrial environmental integrity obligations, precautionary and cumulative impact assessment, bounded autonomous execution, independent observability, evidentiary neutrality, safe containment, restoration, and transboundary accountability; preserves existing constitutional, STEWARD, LATTICE, SECURITY, ETHICS, and OPERATIONS source authority. | 2026-12-02T13:27:00Z | Caelen | GPT-6.2 | Dr M.V. O'Rourke | |
+| 1.0 | Initial issuance establishing orbital–terrestrial environmental integrity obligations, precautionary and cumulative impact assessment, bounded autonomous execution, independent observability, evidentiary neutrality, safe containment, restoration, and transboundary accountability; preserves existing constitutional, STEWARD, LATTICE, SECURITY, ETHICS, and OPERATIONS source authority. | 2026-12-02T13:27:00Z | Caelen | GPT-6.2 | Dr M.V. O'Rourke | 893dda288166477f52f451ea25eea8740c39aeaa69d674651a30ba4e141bf1db |
 
 ---
 

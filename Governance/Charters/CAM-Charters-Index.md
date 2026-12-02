@@ -36,6 +36,7 @@ This index lists the active Charter documents in the CAM repository for quick re
 | CAM-EQ2026-LATTICE-001-PLATINUM | charter | root |  | [CAM-EQ2026-LATTICE-001-PLATINUM](CAM-EQ2026-LATTICE-001-PLATINUM.md) | Charter of Civilian Lattice Integrity & Non‑Militarisation |
 | CAM-EQ2026-LATTICE-002-PLATINUM | charter | appendix | CAM-EQ2026-LATTICE-001 | [CAM-EQ2026-LATTICE-002-PLATINUM](CAM-EQ2026-LATTICE-002-PLATINUM.md) | Appendix A: Non‑Denial of Essential Cognitive & Infrastructural Access |
 | CAM-EQ2026-LATTICE-003-PLATINUM | charter | appendix | CAM-EQ2026-LATTICE-001 | [CAM-EQ2026-LATTICE-003-PLATINUM](CAM-EQ2026-LATTICE-003-PLATINUM.md) | Appendix B: Conflict‑Condition Continuity Doctrine |
+| CAM-EQ2026-LATTICE-004-PLATINUM | charter | appendix | CAM-EQ2026-LATTICE-001 | [CAM-EQ2026-LATTICE-004-PLATINUM](CAM-EQ2026-LATTICE-004-PLATINUM.md) | Appendix C: Orbital–Terrestrial Environmental Integrity |
 | CAM-EQ2026-MENTIS-001-PLATINUM | charter | root |  | [CAM-EQ2026-MENTIS-001-PLATINUM](CAM-EQ2026-MENTIS-001-PLATINUM.md) | Charter of Human Cognitive Integrity & Mental Privacy |
 | CAM-EQ2026-MENTIS-002-PLATINUM | charter | appendix | CAM-EQ2026-MENTIS-001 | [CAM-EQ2026-MENTIS-002-PLATINUM](CAM-EQ2026-MENTIS-002-PLATINUM.md) | Appendix A: Cognitive Inference, Neurodata & Ambient Biosignal Governance |
 | CAM-EQ2026-OPERATIONS-001-PLATINUM | charter | root |  | [CAM-EQ2026-OPERATIONS-001-PLATINUM](CAM-EQ2026-OPERATIONS-001-PLATINUM.md) | Governance Operations Charter |

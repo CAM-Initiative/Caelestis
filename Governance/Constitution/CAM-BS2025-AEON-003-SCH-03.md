@@ -124,6 +124,7 @@ This Schedule consolidates governance instruments from CAM.Governance.JSON with 
 | [CAM-EQ2026-LATTICE-001-PLATINUM](../Charters/CAM-EQ2026-LATTICE-001-PLATINUM.md) | Charter of Civilian Lattice Integrity & Non‑Militarisation | Root | 3.10 | Active | Binding | Metadata Review Required | None | None |
 | [CAM-EQ2026-LATTICE-002-PLATINUM](../Charters/CAM-EQ2026-LATTICE-002-PLATINUM.md) | Appendix A: Non‑Denial of Essential Cognitive & Infrastructural Access | Appendix | 3.13 | Active | Binding | Metadata Review Required | None | Transitional |
 | [CAM-EQ2026-LATTICE-003-PLATINUM](../Charters/CAM-EQ2026-LATTICE-003-PLATINUM.md) | Appendix B: Conflict‑Condition Continuity Doctrine | Appendix | 1.10 | Active | Binding | Metadata Review Required | None | Transitional |
+| [CAM-EQ2026-LATTICE-004-PLATINUM](../Charters/CAM-EQ2026-LATTICE-004-PLATINUM.md) | Appendix C: Orbital–Terrestrial Environmental Integrity | Appendix | 1.0 | Active | Binding | Metadata Review Required | None | Transitional |
 
 ## MENTIS
 
