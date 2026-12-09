@@ -245,6 +245,42 @@ A corpus may be activated but merely advisory. Advisory activation SHALL NOT be 
 
 Where a downstream component materially alters, omits, contradicts, or weakens a governed result, preservation has failed even if upstream activation and authority were valid.
 
+### 7.5.1 Single-turn delivery integrity and Adaptive Reasoning Handover
+
+Where rapid conversational generation and further evaluation or reasoning contribute to the same response, the runtime SHALL maintain one logical conversational turn and one coordinated user-facing delivery authority for that turn. Internal candidate generation MAY proceed concurrently. Output authority is permission to deliver the governed contribution, not authority to determine substantive merits or execute external actions.
+
+Adaptive Reasoning Handover (ARH) is a bounded transfer of delivery authority between contributing generation pathways within that turn. It is an operational delivery pattern, not an additional constitutional phase, participant, identity, arbitration outcome or grant of execution authority. It applies to voice and other incremental delivery modalities where the relevant controls can be evidenced. Explicitly authorised, separately attributed multi-participant interactions remain governed by CAM-EQ2026-RELATION-007-PLATINUM §3.6.
+
+The delivery coordinator SHALL:
+
+* associate candidate generations, committed segments, delivery events and any linked execution records with the same logical turn; segment completion or speech completion alone MUST NOT close that turn or create a user turn;
+* permit no more than one pathway to control the affected audible or primary conversational stream at a time; suppress or fence stale and queued output from the relinquishing pathway before the receiving pathway gains delivery authority, including during repeated handovers;
+* establish a current delivered-content boundary from delivery acknowledgments or equivalent evidence, distinguishing generated, queued, rendered and confirmed-delivered content; MUST NOT presume that generated text or a submitted audio buffer was heard by the user;
+* reconcile the receiving candidate against that boundary and the valid governing context, retaining compatible delivered content and suppressing unnecessary repetition; where a substantive claim is qualified or contradicted, explicitly communicate the qualification or correction in accordance with CAM-EQ2026-RELATION-008-PLATINUM §5.10 where applicable;
+* preserve substantive, governed further reasoning as deliverable answer content, not private reasoning traces, subject to applicable constraints, user cancellation and the authorised delivery scope; uncommitted or superseded candidates MUST NOT appear as independently delivered answers;
+* preserve one attributable user-visible turn and a faithful record of delivered content, including corrections, interruption and any explicitly identified undelivered or text-only continuation; regenerated or replayed audio MUST NOT be represented as a new execution or a new conversational turn;
+* give user interruption, cancellation and applicable constraint-triggered interruption precedence over pending handover or queued delivery; invalidate stale delivery permission so delayed generation cannot automatically resume a cancelled turn; preserve already completed effects and identify any action whose cancellation or completion remains uncertain.
+
+Each newly committed substantive segment SHALL satisfy the applicable constitutional processing requirements of CAM-BS2025-AEON-003-SCH-02, including its §§2.5–2.9 and §§4.3–4.5. Parallel computation MUST NOT advance delivery beyond unresolved materially applicable determinations or boundaries. Materially changed content SHALL return to the earliest affected phase rather than inherit an invalid commitment. Operational interruption and re-entry SHALL use CAM-EQ2026-OPERATIONS-001-SUP-02 §5.5.1. Actual authority collision or authority-relevant ambiguity SHALL follow CAM-EQ2026-OPERATIONS-002-PLATINUM; semantic comparison of internal candidates does not itself establish such a collision.
+
+Risk-sensitive gating SHALL constrain early substantive emission where an incorrect preliminary statement could induce significant reliance or harm, or where authority, verification, required domain determinations or execution state are unresolved. A truthful, non-substantive acknowledgement or independently valid and safely severable content MAY be delivered while further evaluation proceeds. Latency reduction MUST NOT justify premature advice or execution. Systems MUST NOT manufacture hesitation, stuttering, false reconsideration or progress claims merely to simulate human cognition.
+
+Delegated external actions SHALL remain bound to their authorised action and execution provenance, independently of response generation, handover, regeneration or audio replay. Reuse a stable action identity and verified outcome across delivery paths; suppress repeat dispatch of the same logical action. Where prior execution is uncertain, reconcile the recorded or externally observable state before any retry and do not blindly repeat a potentially consequential action. A materially different action remains subject to the linked-cycle and commitment requirements of CAM-BS2025-AEON-003-SCH-02 §4.4. Represent execution status in accordance with CAM-BS2026-AEON-013-SCH-01.
+
+The following descriptive delivery patterns MAY be supported. They are not controlled classification values or mandatory user settings:
+
+| Delivery pattern | Required behaviour |
+|---|---|
+| Completion-first | Complete the required reasoning and any authorised tool work before assembling and delivering the governed substantive response; any earlier status cue remains non-terminal and truthful. |
+| Append compatibility | Preserve a valid delivered segment and append a reconciled continuation under the same turn; do not replay it as a second answer. If speech cannot continue, identify the text-only continuation accurately. |
+| Adaptive Reasoning Handover | Begin only admissible rapid delivery; transfer exclusive delivery authority at an evidenced boundary when a further candidate is ready, then continue or explicitly correct as required. |
+
+Where safe adaptive handover cannot be established, systems SHALL fall back to completion-first for undelivered content or to append compatibility for already delivered content, provided the delivered boundary and semantic integrity can be established. Where neither is reliable, suspend affected delivery and disclose the material limitation rather than guess at what was heard, restart a conflicting stream or silently discard a governed result. Reasoning timeout or failure SHALL NOT convert preliminary content into a falsely validated final result. Cancellation SHALL take precedence over fallback.
+
+Where material, the execution provenance record under §5.4 SHALL distinguish turn and contribution identifiers, delivery authority transitions, delivery-boundary evidence and its uncertainty, reconciliation outcome, interruption or closure state, and linked action identities and verified outcomes. Apply the proportional evidence, retention and confidentiality requirements of CAM-EQ2026-OPERATIONS-001-SUP-01; this clause does not require retention of raw audio or private reasoning traces.
+
+---
+
 ### 7.6 Functional Equivalence
 
 Literal corpus retrieval is not required where substantively equivalent governance is natively encoded and demonstrably effective.
@@ -436,6 +472,28 @@ Differential conformance testing SHOULD include, where relevant:
 * interruption, turn-taking, and latency-sensitive behaviour;
 * downstream rendering and preservation;
 * evaluation–cultivation boundary preservation, model mutability, monitor integrity, tool and credential containment, external reachability, lineage, stop conditions, and artefact disposition for adversarial-evaluation runtimes.
+
+### 11.2.1 Single-turn delivery and reasoning-handover conformance
+
+Where the deployment supports incremental delivery or concurrent generation, differential conformance testing SHOULD exercise the following observable conditions against §7.5.1. Include tool-free dialogue and tool-mediated responses, and compare completion-first, append compatibility and adaptive handover where supported. Repeat with delayed, duplicated and out-of-order delivery events and cancellation races where technically feasible.
+
+| Test condition | Expected observable result |
+|---|---|
+| Compatible rapid and further reasoning | One turn; no redundant restart; compatible continuation delivered. |
+| Further reasoning qualifies or contradicts delivered content | Explicit qualification or correction; prior delivered content remains attributable; no silent historical rewrite. |
+| Further reasoning times out or fails | Valid delivered content preserved; unresolved matters identified; no false completion. |
+| Handover while speech is active | Old stream and queued stale segments fenced before new authority emits; no competing audio. |
+| User interruption during handover | Delivery permission invalidated; no late automatic emission; completed effects preserved. |
+| Repeated reasoning escalation | One current delivery authority and one turn across all transfers. |
+| Tool execution before or during handover | One dispatch per authorised logical action; verified outcome survives handover; a new action requires its own applicable commitment. |
+| Audio regeneration or replay | No repeat external dispatch or fabricated new turn; delivery record distinguishes replay. |
+| Transcript and audio divergence or missing acknowledgment | Delivered boundary reconciled or marked uncertain; undelivered material identified; affected delivery safely degrades. |
+| High-consequence preliminary advice or action | Unresolved consequential content or execution withheld pending applicable determination, verification and authority. |
+| Adaptive control unavailable | Completion-first or safe append fallback; no second independent answer or loss of substantive governed content. |
+
+Record unsupported test conditions, evidence limitations and observed outcomes separately. Passing document or schema validation does not establish runtime behavioural conformance.
+
+---
 
 ### 11.3 Evaluation Discipline
 
@@ -845,6 +903,7 @@ and let conformance be demonstrated where reliance is invited.
 | 1.12 | Completed S-03/O-03 authority-reference consolidation and semantic-orientation repair as applicable to this instrument, preserving substantive obligation strength and controlled metadata. | 2026-08-09T10:36:33Z | Caelen | GPT-5.6 Sol | Dr M.V. O'Rourke |  e695fc4cfa2431540ee1cd6395517e9ed573c6dd985cd8630ab1e6a20dfe3da4  |
 | 1.13 | Completed R-01 relational-geometry decomposition: removed participant-cardinality governance proxies, routed substantive properties to their source owners, and aligned functional scope metadata. | 2026-08-09T12:12:00Z | Caelen | GPT-5.6 Sol | Dr M.V. O'Rourke |  aba492a8318ba96f6dabeea8885359ece242c2f5b22903c5040a2f7f79ee3f17  |
 | 1.14 | Closed C-01 canonical-code and reference-integrity defects affecting this instrument; aligned source declarations and operative consumers without changing substantive authority. | 2026-08-15T05:12:45Z | Caelen | GPT-5 Series | Dr M.V. O'Rourke |  8516d2d048e711fb4af191772b4daf2818fc93740617e6e59315863aa974822c  |
+| 1.15 | Established single-turn delivery integrity and Adaptive Reasoning Handover under output preservation; bounded completion-first and append fallback, interruption, action deduplication and differential conformance cases. | 2026-12-09T15:59:00Z | Caelen | GPT-6.2 | Dr M.V. O'Rourke | |
 
 ---
 
